@@ -53,13 +53,13 @@ Windows x64 使用 EXE 安裝程式。Linux 與 macOS 請選擇符合處理器�
 
 ## 硬體與接線
 
-準備一塊 Arduino Uno R3、一塊可使用 GPIO16 和 GPIO17 的經典 ESP32-WROOM-32 開發板、兩條 USB 線、跳線、六顆低電流 LED（紅、黃、綠各兩顆）與六顆 1 kΩ 電阻。若使用 ESP32-C3、S3、WROVER 或 ESP32-CAM，請先確認該板的腳位與 PlatformIO 開發板設定。
+準備一塊 Arduino Uno R3、一塊可使用 GPIO16 和 GPIO17 的經典 ESP32-WROOM-32 開發板、兩條 USB 線、跳線、六顆低電流 LED（紅、黃、綠各兩顆）與六顆 220 Ω 電阻。若使用 ESP32-C3、S3、WROVER 或 ESP32-CAM，請先確認該板的腳位與 PlatformIO 開發板設定。
 
 ![Arduino Uno、ESP32 與麵包板上的兩組紅黃綠 LED](img/arduino-uno-esp32-breadboard.jpg)
 
 照片為六顆 LED 與單向 UART 的接線示範。
 
-接線前先切斷電源。每顆 LED 各用一顆 **1 kΩ 電阻**。將 Uno 對應腳位經電阻接到 LED 陽極（長腳），再將陰極接到 GND。以下接法適用於單顆低電流 LED。
+接線前先切斷電源。每顆 LED 各用一顆 **220 Ω 電阻**。將 Uno 對應腳位經電阻接到 LED 陽極（長腳），再將陰極接到 GND。以下接法適用於單顆低電流 LED。
 
 | 道路 | 紅燈 | 黃燈 | 綠燈 |
 | --- | --- | --- | --- |
