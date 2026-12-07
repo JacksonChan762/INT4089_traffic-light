@@ -55,13 +55,13 @@ Use **Open Traffic Light Test Lab (new tab)** to test the camera against on-scre
 
 ## Hardware and wiring
 
-Use an Arduino Uno R3, a classic ESP32-WROOM-32 development board with GPIO16 and GPIO17 available, six low-current LEDs, six 1 kΩ resistors, jumper wires and two USB cables. Check the specific pinout and PlatformIO board setting if using another ESP32 variant.
+Use an Arduino Uno R3, a classic ESP32-WROOM-32 development board with GPIO16 and GPIO17 available, six low-current LEDs, six 220 Ω resistors, jumper wires and two USB cables. Check the specific pinout and PlatformIO board setting if using another ESP32 variant.
 
 <img src="img/arduino-uno-esp32-breadboard.jpg" width="420" alt="An Arduino Uno R3 and ESP32 beside a breadboard with two sets of traffic-light LEDs">
 
 *The bench prototype with one red, yellow and green LED per road.*
 
-Disconnect both USB power cables before wiring. For each LED, connect its Uno pin through its own **1 kΩ resistor** to the anode (long leg). Connect the cathode to GND.
+Disconnect both USB power cables before wiring. For each LED, connect its Uno pin through its own **220 Ω resistor** to the anode (long leg). Connect the cathode to GND.
 
 | Road | Red | Yellow | Green |
 | --- | --- | --- | --- |
